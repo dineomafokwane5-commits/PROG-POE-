@@ -1,1 +1,1 @@
-https://github.com/dineomafokwane5-commits/PROG-POE-.git
+A Java-based messaging system developed for a programming POE. The project demonstrates core software development concepts including object-oriented programming, array manipulation, message validation, search and delete functionality, JSON file storage, and automated unit testing using JUnit.
